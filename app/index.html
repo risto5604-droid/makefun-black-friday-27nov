@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealVerdict — Black Friday 2026 deals, checked one by one</title>
+<meta name="description" content="24 real Black Friday 2026 deals at Amazon, Best Buy and Walmart, each price-checked on 27 Nov 2026 with an honest verdict: new low, strong price, or routine sale.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Black Friday · 27–30 Nov 2026</p>
+    <h1>Deal<span>Verdict</span></h1>
+    <p class="tagline">Black Friday deals, checked one by one. Every price on this page was read on 27 November 2026 in a deal source that names the store — and every deal carries an honest verdict: a true new low, a strong price, or a routine sale.</p>
+    <div class="stats">
+      <div class="stat"><b>24</b><span>deals checked</span></div>
+      <div class="stat"><b>9</b><span>new all-time lows</span></div>
+      <div class="stat"><b>$3,676</b><span>total savings if you bought one of each</span></div>
+      <div class="stat"><b>61%</b><span>biggest cut (Ring doorbell)</span></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="list-view">
+    <section class="controls" aria-label="Find a deal">
+      <div class="search-row">
+        <div class="search-field">
+          <label for="search">Search deals</label>
+          <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “Dyson”…">
+        </div>
+        <div class="filter-field">
+          <label for="store-filter">Store</label>
+          <select id="store-filter"></select>
+        </div>
+        <div class="filter-field">
+          <label for="discount-filter">Minimum discount</label>
+          <select id="discount-filter">
+            <option value="0">Any discount</option>
+            <option value="20">20% off or more</option>
+            <option value="30">30% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </div>
+        <div class="filter-field">
+          <label for="sort">Sort by</label>
+          <select id="sort">
+            <option value="best">Best deals first</option>
+            <option value="discount">Biggest % off</option>
+            <option value="saving">Biggest $ saving</option>
+            <option value="price-low">Lowest price</option>
+          </select>
+        </div>
+      </div>
+      <div class="chips" id="category-chips" aria-label="Filter by category"></div>
+    </section>
+    <p class="count-line" id="count-line">Showing all 24 deals — best first</p>
+    <section class="deal-grid" id="deal-grid" aria-label="Deals"></section>
+    <section class="method">
+      <h2>How these deals were checked</h2>
+      <p>Each price was read on 27 November 2026 in a deals source that names the store (9to5Mac, 9to5Toys, CNN Underscored, The Verge, DealNews, MacRumors, DansDeals and the stores' own Black Friday releases). The source is named on every card. “New low” means the source calls it the lowest price ever; “Strong price” is a deep cut or a rare first cut on a new product; “Routine sale” is a real cut that is small or ordinary. Prices move all day on Black Friday — the price at checkout is the final word.</p>
+    </section>
+  </div>
+  <div id="detail-view" hidden></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>DealVerdict — an independent Black Friday deal finder. Not affiliated with Amazon, Best Buy, Walmart, Apple, Sony, Nintendo, LEGO, KitchenAid, Dyson, Bissell or Ring. Store names and product names belong to their owners; links go to the store's listing for the product. All prices checked 27 Nov 2026, 14:00 WIB.</p>
+  </div>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
